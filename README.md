@@ -5,7 +5,7 @@
 Материал: полное собрание сочинений М. И. Цветаевой (Эксмо, 2006)
 Инструменты: Python, spaCy (ru_core_news_md), pymorphy3, pandas, matplotlib
 
-![Типы слов рядом с «любовью»](figures/epithets.png)
+![Типы слов рядом с «любовью»](zvetaeva_love.png)
 
 ---
 
